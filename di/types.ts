@@ -28,3 +28,14 @@ export interface ApiMetadata {
     duration?: number;
     version?: string;
 }
+
+/**
+ * API Client Configuration
+ */
+export interface ApiClientConfig {
+    httpClient: IHttpClient;
+    tokenStorage: ITokenStorage;
+    logger: ILogger;
+    requestInterceptors?: IRequestInterceptor[];
+    responseInterceptors?: IResponseInterceptor[];
+}
